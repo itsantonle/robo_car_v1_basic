@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Skillet Car Control</title>
+        <link rel="stylesheet" href="style.css">
+        <script type="text/javascript" src="script.js"></script>
+    </head>
+    <body>
+        <h1>Skillet Car Control!</h1>
+        <div id="sensorStatus">
+            <div class="sensor" id="leftSensor"></div>
+            <div class="sensor" id="centerSensor"></div>
+            <div class="sensor" id="rightSensor"></div>
+        </div>
+        <div id="controlContainer">
+            <div class="row">
+                <button onmouseup="sendCommand('stop')" onmousedown="sendCommand('forward')">Forward</button>
+            </div>
+            <div id="middleRow">
+                <button onmouseup="sendCommand('stop')" onmousedown="sendCommand('left')">Left</button>
+                <button onclick="sendCommand('stop')">Stop</button>
+                <button onmouseup="sendCommand('stop')" onmousedown="sendCommand('right')">Right</button>
+            </div>
+            <div class="row">
+                <button onmouseup="sendCommand('stop')" onmousedown="sendCommand('backward')">Backward</button>
+            </div>
+        </div>
+    </body>
+</html>
